@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+:root {
+    --cor-principal: #000000;
+    --cor-secundaria: #960000;
+    --cor-destaque: #4c4d26;
+    --cor-fundo: #ff990063;
+}
+
+body {
+    font-family: 'Chakra Petch', sans-serif;
+    color: var(--cor-principal);
+    background-color: var(--cor-fundo);
+}
+a.project-box {
+    background-color: var(--cor-box-projeto);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    border-radius: 12px;
+    padding: 0;
+    transition: box-shadow 0.2s;
+}
+
+.project-box:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+/* Botão de acessibilidade (flutuante) */
+#botao-acessibilidade {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--cor-secundaria);
+    color: #fff;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+    z-index: 9999;
+    font-weight: 700;
+}
+
+#botao-acessibilidade.rotacao-botao{transform: rotate(90deg);transition:transform .2s}
+
+/* Container de opções */
+#opcoes-acessibilidade {
+    position: fixed;
+    right: 20px;
+    bottom: 80px;
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    z-index: 9999;
+}
+
+#opcoes-acessibilidade.apresenta-lista { display: flex; }
+
+.acess-btn-option {
+    background: #fff;
+    border: 1px solid rgba(0,0,0,0.12);
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    min-width: 48px;
+}
+
+/* Modo alto contraste: links amarelos e fundo escurecido */
+.alto-contraste {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+.alto-contraste a,
+.alto-contraste .btn-link,
+.alto-contraste a:visited {
+    color: #ffea00 !important;
+}
+.alto-contraste .card,
+.alto-contraste .card-body {
+    background: #111 !important;
+    color: #fff !important;
+}
+/* Garantir que modais também sigam o modo alto-contraste */
+.alto-contraste .modal,
+.alto-contraste .modal-backdrop,
+.alto-contraste .modal-dialog,
+.alto-contraste .modal-content,
+.alto-contraste .modal-header,
+.alto-contraste .modal-body,
+.alto-contraste .modal-footer {
+    background: #000 !important;
+    color: #fff !important;
+}
+.alto-contraste .modal-content { border-color: #333 !important; }
+.alto-contraste .modal .btn,
+.alto-contraste .modal .btn-primary,
+.alto-contraste .modal .btn-outline-secondary {
+    background: #111 !important;
+    color: #ffea00 !important;
+    border-color: #444 !important;
+}
+.alto-contraste .modal .btn-primary {
+    background: #222 !important;
+    color: #ffea00 !important;
+}
+.alto-contraste .modal a,
+.alto-contraste .modal a:visited {
+    color: #ffea00 !important;
+}
+
+h1, h2, h5 {
+    color: var(--cor-secundaria);
+    font-weight: 700;
+}
+
+.lead, .btn-link {
+    color: var(--cor-destaque);
+    font-weight: 700;
+}
+
+a, .btn-link:hover {
+    color: var(--cor-principal)
+}
+
+a:hover{
+    color: var(--cor-destaque);
+}
